@@ -21,27 +21,27 @@ An isolated AWS cloud security lab demonstrating end-to-end SSH brute-force dete
 Configured the Amazon CloudWatch Agent (`eu-north-1`) on the target Ubuntu server to ship `/var/log/auth.log` events into the custom `/cloudbank/bank_server/auth` log group and verified endpoint connectivity.
 
 * **Connectivity & `logger` Test:**
-  ![CloudWatch Connectivity Test](./evidence/02-cloudwatch-connectivity-test.png)
+  ![CloudWatch Connectivity Test](./evidence/02-cloudwatch-connectivity-test.png.png)
 * **CloudWatch Log Group & Active Stream:**
-  ![CloudWatch Log Group](./evidence/03-cloudwatch-log-group.png)
+  ![CloudWatch Log Group](./evidence/03-cloudwatch-log-group.png%20(2).png)
 
 ### 2. Simulated Brute-Force & Centralized Log Ingestion
 Temporarily enabled password authentication strictly inside the isolated private subnet to evaluate authentication telemetry against repeated SSH login attempts.
 
-![CloudWatch Brute Force Logs](./evidence/04-cloudwatch-brute-force-logs.png)
+![CloudWatch Brute Force Logs](./evidence/04-cloudwatch-brute-force-logs.png.png)
 
 ### 3. CloudWatch Metric Alarm & Amazon SNS Alerting
 Created a metric filter tracking `FailedPasswordCount` under the `SSHSecurity` namespace and attached a CloudWatch Alarm (`SSH-BruteForce-Attack`, threshold `>= 1` within 5 minutes) to trigger an immediate SNS email alert.
 
 * **CloudWatch Metric Alarm Configuration:**
-  ![CloudWatch Metric Alarm](./evidence/05-cloudwatch-metric-alarm.png)
+  ![CloudWatch Metric Alarm](./evidence/05-cloudwatch-metric-alarm.png.png)
 * **Amazon SNS Email Notification:**
-  ![SNS Email Alert](./evidence/06-sns-email-alert.png)
+  ![SNS Email Alert](./evidence/06-sns-email-alert.png.png)
 
 ### 4. Automated Containment with Fail2ban
 Configured Fail2ban (`sshd` jail) to monitor `systemd` SSH authentication units and automatically ban offending source IPs after repeated failures.
 
-![Fail2ban Ban Verification](./evidence/01-fail2ban-ban-verification.png)
+![Fail2ban Ban Verification](./evidence/01-fail2ban-ban-verification.png.png)
 
 ---
 
