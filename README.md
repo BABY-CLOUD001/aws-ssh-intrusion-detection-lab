@@ -24,6 +24,10 @@ Configured the Amazon CloudWatch Agent (`eu-north-1`) on the target Ubuntu serve
   ![CloudWatch Connectivity Test](./evidence/02-cloudwatch-connectivity-test.png.png)
 * **CloudWatch Log Group & Active Stream:**
   ![CloudWatch Log Group](./evidence/03-cloudwatch-log-group.png%20(2).png)
+* **CloudWatch Agent Configuration:**
+  ![CloudWatch Agent Configuration](./configs/YOUR_EXACT_CONFIG_FILENAME)
+
+  
 
 ### 2. Simulated Brute-Force & Centralized Log Ingestion
 Temporarily enabled password authentication strictly inside the isolated private subnet to evaluate authentication telemetry against repeated SSH login attempts.
