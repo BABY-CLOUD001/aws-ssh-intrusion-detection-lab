@@ -6,7 +6,7 @@ An isolated AWS cloud security lab demonstrating end-to-end SSH brute-force dete
 * **Lab Demo Walkthrough (7 mins):** [Watch the end-to-end attack simulation, SNS alerting & Fail2ban containment demo](https://drive.google.com/file/d/1-mv9LSACK5Uxe6-HscFIEDFRDUllZyG2/view?usp=sharing)
 
 ## Architecture Overview
-![AWS Security Architecture](./cloudarchitecture.png)
+![AWS Security Architecture](./architecture/cloudarchitecture.png.png)
 
 * **Network Segmentation:** Custom AWS VPC separating a public subnet (isolated testing EC2, Internet Gateway, NAT Gateway) from a private subnet housing the target Ubuntu server.
 * **Zero Public SSH Exposure:** Administrative access managed through **AWS Systems Manager Session Manager** (IAM + MFA) with no inbound SSH open to the public internet.
